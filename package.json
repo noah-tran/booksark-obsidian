@@ -1,0 +1,37 @@
+{
+	"name": "booksark-obsidian",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Export Obsidian notes as an EPUB ebook",
+	"type": "module",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/noah-tran/booksark-obsidian.git"
+	},
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc --noEmit && node esbuild.config.mjs production",
+		"lint": "eslint . --max-warnings 0",
+		"test": "vitest run",
+		"version": "node version-bump.mjs && git add manifest.json versions.json"
+	},
+	"dependencies": {
+		"fflate": "0.8.4",
+		"htmlparser2": "12.0.0",
+		"marked": "18.4.4",
+		"marked-footnote": "1.4.0"
+	},
+	"devDependencies": {
+		"@types/node": "24.19.5",
+		"esbuild": "0.28.2",
+		"eslint": "9.39.5",
+		"eslint-plugin-obsidianmd": "0.6.0",
+		"globals": "17.15.1",
+		"jiti": "2.7.0",
+		"obsidian": "1.16.0",
+		"typescript": "6.0.3",
+		"typescript-eslint": "8.77.0",
+		"vitest": "4.1.12"
+	}
+}

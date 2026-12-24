@@ -1,0 +1,44 @@
+{
+  "exportNote": {
+    "en": "Export note to EPUB",
+    "es": "Exportar nota a EPUB",
+    "zh": "将笔记导出为 EPUB",
+    "ja": "ノートをEPUBに書き出す",
+    "vi": "Xuất ghi chú sang EPUB"
+  },
+  "exportFolder": {
+    "en": "Export folder to EPUB",
+    "es": "Exportar carpeta a EPUB",
+    "zh": "将文件夹导出为 EPUB",
+    "ja": "フォルダーをEPUBに書き出す",
+    "vi": "Xuất thư mục sang EPUB"
+  },
+  "working": {
+    "en": "Making the ebook",
+    "es": "Creando el ebook",
+    "zh": "正在制作电子书",
+    "ja": "電子書籍を作成しています",
+    "vi": "Đang tạo ebook"
+  },
+  "done": {
+    "en": "Ebook saved: $1",
+    "es": "Ebook guardado: $1",
+    "zh": "电子书已保存：$1",
+    "ja": "電子書籍を保存しました：$1",
+    "vi": "Đã lưu ebook: $1"
+  },
+  "noNotes": {
+    "en": "This folder has no notes. Choose a folder with Markdown files.",
+    "es": "Esta carpeta no tiene notas. Elige una carpeta con archivos Markdown.",
+    "zh": "此文件夹中没有笔记。请选择包含 Markdown 文件的文件夹。",
+    "ja": "このフォルダーにはノートがありません。Markdownファイルのあるフォルダーを選んでください。",
+    "vi": "Thư mục này không có ghi chú. Chọn thư mục có tệp Markdown."
+  },
+  "failed": {
+    "en": "The ebook couldn't be made. Try again with fewer notes, or without large pictures.",
+    "es": "No se pudo crear el ebook. Prueba con menos notas o sin imágenes grandes.",
+    "zh": "无法制作电子书。请减少笔记数量，或去掉较大的图片后重试。",
+    "ja": "電子書籍を作成できませんでした。ノートを減らすか、大きな画像を除いてもう一度試してください。",
+    "vi": "Không tạo được ebook. Thử lại với ít ghi chú hơn hoặc bỏ bớt ảnh lớn."
+  }
+}
