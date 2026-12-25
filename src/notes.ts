@@ -19,7 +19,7 @@ const html = (text: string) => text.replace(/[&<>"]/g, (sign) => `&#${sign.charC
 const order = new Intl.Collator(undefined, { numeric: true });
 
 /** Folders in the order that the file list shows: by name, and "2" before "10". */
-export const inOrder = (paths: readonly string[]) => [...paths].sort(order.compare);
+export const inOrder = (paths: readonly string[]) => [...paths].sort((a, b) => order.compare(a, b));
 
 /** One book from one or more notes. With more than one, each becomes a chapter. */
 export async function bookFromNotes(vault: Vault, paths: readonly string[], title: string): Promise<Book> {
