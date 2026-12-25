@@ -1,6 +1,6 @@
 {
 	"name": "booksark-obsidian",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"description": "Export Obsidian notes as an EPUB ebook",
 	"type": "module",
