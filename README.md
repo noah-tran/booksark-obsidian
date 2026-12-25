@@ -47,7 +47,14 @@ All of them are optional. Without a title, the book is called like the note. A f
 
 ## Install
 
-The plugin needs Obsidian 1.8.7 or later. Until it is listed in the community plugins, install it by hand:
+The plugin needs Obsidian 1.8.7 or later. It is in Obsidian's [community directory](https://community.obsidian.md/plugins/booksark):
+
+1. In Obsidian, open **Settings → Community plugins**. If Restricted mode is on, turn it off.
+2. Select **Browse**, search for **BooksArk**, then select **Install** and **Enable**.
+
+New versions come through **Check for updates** in the same settings.
+
+### Install by hand
 
 1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/noah-tran/booksark-obsidian/releases/latest).
 2. Put both in the folder `.obsidian/plugins/booksark` of your vault. Create the folder if it isn't there.
